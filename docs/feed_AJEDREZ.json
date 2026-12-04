@@ -3,8 +3,26 @@
   "emoji": "♟",
   "label": "Ajedrez",
   "color": "#3D3D3D",
-  "updatedAt": 1796376709222,
+  "updatedAt": 1796415908474,
   "posts": [
+    {
+      "id": "0841d894eb98e9a0a3d03c16853b22d59d3f044d",
+      "category": "AJEDREZ",
+      "subcategory": "Problemas diarios",
+      "title": "Puzzle de ajedrez del día",
+      "summary": "Un problema táctico para resolver hoy. Rating 1916, jugado 62704 veces. Temas: deflection, middlegame, crushing, long.",
+      "curiousFact": "Este puzzle entrena: deflection, middlegame, crushing, long.",
+      "whyItMatters": "Resolver un problema táctico por día es una de las formas más efectivas de mejorar en ajedrez.",
+      "imageUrl": "https://picsum.photos/seed/0aad7a7ac549/800/450",
+      "sourceName": "Lichess",
+      "sourceUrl": "https://lichess.org/training/HEZam",
+      "publishedAt": 1796415874341,
+      "fetchedAt": 1796415874341,
+      "readingSeconds": 20,
+      "extendedContent": null,
+      "lang": "es",
+      "aiEnhanced": false
+    },
     {
       "id": "c06ebe37ea82350ddb7d8a5ea0df9f683678224c",
       "category": "AJEDREZ",
@@ -89,7 +107,7 @@
       "sourceName": "GitHub · Stockfish",
       "sourceUrl": "https://github.com/official-stockfish/Stockfish/releases/tag/stockfish-dev-20261130-96b1f64e",
       "publishedAt": 1796078281000,
-      "fetchedAt": 1796376674269,
+      "fetchedAt": 1796415874569,
       "readingSeconds": 20,
       "extendedContent": null,
       "lang": "en",
@@ -615,24 +633,6 @@
       "readingSeconds": 20,
       "extendedContent": null,
       "lang": "en",
-      "aiEnhanced": false
-    },
-    {
-      "id": "3df07e7c7c74536e433ac3b992847620c0f8cb97",
-      "category": "AJEDREZ",
-      "subcategory": "Problemas diarios",
-      "title": "Puzzle de ajedrez del día",
-      "summary": "Un problema táctico para resolver hoy. Rating 1915, jugado 99750 veces. Temas: deflection, mateIn2, middlegame, short.",
-      "curiousFact": "Este puzzle entrena: deflection, mateIn2, middlegame, short.",
-      "whyItMatters": "Resolver un problema táctico por día es una de las formas más efectivas de mejorar en ajedrez.",
-      "imageUrl": "https://picsum.photos/seed/ab07988c13e4/800/450",
-      "sourceName": "Lichess",
-      "sourceUrl": "https://lichess.org/training/f9Xve",
-      "publishedAt": 1794703718827,
-      "fetchedAt": 1794703718827,
-      "readingSeconds": 20,
-      "extendedContent": null,
-      "lang": "es",
       "aiEnhanced": false
     }
   ]
