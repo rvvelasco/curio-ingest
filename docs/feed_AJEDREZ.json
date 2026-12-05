@@ -3,8 +3,26 @@
   "emoji": "♟",
   "label": "Ajedrez",
   "color": "#3D3D3D",
-  "updatedAt": 1796470422988,
+  "updatedAt": 1796500680574,
   "posts": [
+    {
+      "id": "da369063948e38b8108c80631a45e79a18cb8466",
+      "category": "AJEDREZ",
+      "subcategory": "Problemas diarios",
+      "title": "Puzzle de ajedrez del día",
+      "summary": "Un problema táctico para resolver hoy. Rating 1955, jugado 55500 veces. Temas: endgame, short, crushing, pawnEndgame.",
+      "curiousFact": "Este puzzle entrena: endgame, short, crushing, pawnEndgame.",
+      "whyItMatters": "Resolver un problema táctico por día es una de las formas más efectivas de mejorar en ajedrez.",
+      "imageUrl": "https://picsum.photos/seed/c4be2f6fead2/800/450",
+      "sourceName": "Lichess",
+      "sourceUrl": "https://lichess.org/training/6MJFJ",
+      "publishedAt": 1796500645084,
+      "fetchedAt": 1796500645084,
+      "readingSeconds": 20,
+      "extendedContent": null,
+      "lang": "es",
+      "aiEnhanced": false
+    },
     {
       "id": "0841d894eb98e9a0a3d03c16853b22d59d3f044d",
       "category": "AJEDREZ",
@@ -107,7 +125,7 @@
       "sourceName": "GitHub · Stockfish",
       "sourceUrl": "https://github.com/official-stockfish/Stockfish/releases/tag/stockfish-dev-20261130-96b1f64e",
       "publishedAt": 1796078281000,
-      "fetchedAt": 1796438796726,
+      "fetchedAt": 1796500645155,
       "readingSeconds": 20,
       "extendedContent": null,
       "lang": "en",
@@ -615,24 +633,6 @@
       "readingSeconds": 20,
       "extendedContent": null,
       "lang": "es",
-      "aiEnhanced": false
-    },
-    {
-      "id": "b48fd60f6bdbf0c2d8e1496adcff63b64717b66a",
-      "category": "AJEDREZ",
-      "subcategory": "Novedades de Stockfish",
-      "title": "Stockfish Stockfish dev-20261115-5d03b6e5",
-      "summary": "Precompiled binaries of the latest Stockfish development version, built automatically on every commit. > [!NOTE] > For stable, thoroughly tested builds use the [official releases](https://github.com/official-stockfish/Stockfish/releases). > Pre-releases may contain bugs. *Some platforms ship a **universal binary** that automatically selects the best instruction set for your CPU - no manual selection needed.* --- ## Commits - [`5d03b6e5`](https://github.com/official-stockfish/Stockfish/commit/5d…",
-      "curiousFact": "Stockfish es de código abierto y supera con holgura a cualquier humano.",
-      "whyItMatters": "Cada versión suele traer mejoras de fuerza de juego que influyen en el análisis de todo el mundo del ajedrez.",
-      "imageUrl": "https://picsum.photos/seed/cf249e707327/800/450",
-      "sourceName": "GitHub · Stockfish",
-      "sourceUrl": "https://github.com/official-stockfish/Stockfish/releases/tag/stockfish-dev-20261115-5d03b6e5",
-      "publishedAt": 1794730359000,
-      "fetchedAt": 1795172311894,
-      "readingSeconds": 20,
-      "extendedContent": null,
-      "lang": "en",
       "aiEnhanced": false
     }
   ]
