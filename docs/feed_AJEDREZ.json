@@ -3,8 +3,26 @@
   "emoji": "♟",
   "label": "Ajedrez",
   "color": "#3D3D3D",
-  "updatedAt": 1796786426014,
+  "updatedAt": 1796846711806,
   "posts": [
+    {
+      "id": "93fc8be04f2766b2c9065ba85f7166ad222474b2",
+      "category": "AJEDREZ",
+      "subcategory": "Problemas diarios",
+      "title": "Puzzle de ajedrez del día",
+      "summary": "Un problema táctico para resolver hoy. Rating 2158, jugado 105931 veces. Temas: endgame, operaMate, attraction, long.",
+      "curiousFact": "Este puzzle entrena: endgame, operaMate, attraction, long.",
+      "whyItMatters": "Resolver un problema táctico por día es una de las formas más efectivas de mejorar en ajedrez.",
+      "imageUrl": "https://picsum.photos/seed/00d984a8e298/800/450",
+      "sourceName": "Lichess",
+      "sourceUrl": "https://lichess.org/training/DNaRN",
+      "publishedAt": 1796846676081,
+      "fetchedAt": 1796846676081,
+      "readingSeconds": 20,
+      "extendedContent": null,
+      "lang": "es",
+      "aiEnhanced": false
+    },
     {
       "id": "45d6efa364ba43aa658ac89ea392d81725b13a84",
       "category": "AJEDREZ",
@@ -35,7 +53,7 @@
       "sourceName": "GitHub · Stockfish",
       "sourceUrl": "https://github.com/official-stockfish/Stockfish/releases/tag/stockfish-dev-20261208-feb944e2",
       "publishedAt": 1796765382000,
-      "fetchedAt": 1796786391268,
+      "fetchedAt": 1796846676131,
       "readingSeconds": 20,
       "extendedContent": null,
       "lang": "en",
@@ -615,24 +633,6 @@
       "readingSeconds": 20,
       "extendedContent": null,
       "lang": "en",
-      "aiEnhanced": false
-    },
-    {
-      "id": "88bbf072454f95b0b824cd583af85294369650a9",
-      "category": "AJEDREZ",
-      "subcategory": "Problemas diarios",
-      "title": "Puzzle de ajedrez del día",
-      "summary": "Un problema táctico para resolver hoy. Rating 1920, jugado 35580 veces. Temas: endgame, crushing, quietMove, long.",
-      "curiousFact": "Este puzzle entrena: endgame, crushing, quietMove, long.",
-      "whyItMatters": "Resolver un problema táctico por día es una de las formas más efectivas de mejorar en ajedrez.",
-      "imageUrl": "https://picsum.photos/seed/e224a6710d48/800/450",
-      "sourceName": "Lichess",
-      "sourceUrl": "https://lichess.org/training/uiVvC",
-      "publishedAt": 1795172311743,
-      "fetchedAt": 1795172311743,
-      "readingSeconds": 20,
-      "extendedContent": null,
-      "lang": "es",
       "aiEnhanced": false
     }
   ]
