@@ -3,8 +3,26 @@
   "emoji": "♟",
   "label": "Ajedrez",
   "color": "#3D3D3D",
-  "updatedAt": 1797399505558,
+  "updatedAt": 1797439628820,
   "posts": [
+    {
+      "id": "cdcbc5f15964dcc740860fdb2f31d4a6b1ad5a14",
+      "category": "AJEDREZ",
+      "subcategory": "Problemas diarios",
+      "title": "Puzzle de ajedrez del día",
+      "summary": "Un problema táctico para resolver hoy. Rating 1953, jugado 67260 veces. Temas: exposedKing, endgame, fork, long.",
+      "curiousFact": "Este puzzle entrena: exposedKing, endgame, fork, long.",
+      "whyItMatters": "Resolver un problema táctico por día es una de las formas más efectivas de mejorar en ajedrez.",
+      "imageUrl": "https://picsum.photos/seed/7cc461caf390/800/450",
+      "sourceName": "Lichess",
+      "sourceUrl": "https://lichess.org/training/SZo2r",
+      "publishedAt": 1797439596517,
+      "fetchedAt": 1797439596517,
+      "readingSeconds": 20,
+      "extendedContent": null,
+      "lang": "es",
+      "aiEnhanced": false
+    },
     {
       "id": "11dac0bef867ad1d4429f822f321ac7c336eb503",
       "category": "AJEDREZ",
@@ -89,7 +107,7 @@
       "sourceName": "GitHub · Stockfish",
       "sourceUrl": "https://github.com/official-stockfish/Stockfish/releases/tag/stockfish-dev-20261213-84eda064",
       "publishedAt": 1797191808000,
-      "fetchedAt": 1797399473204,
+      "fetchedAt": 1797439596512,
       "readingSeconds": 20,
       "extendedContent": null,
       "lang": "en",
@@ -615,24 +633,6 @@
       "readingSeconds": 20,
       "extendedContent": null,
       "lang": "en",
-      "aiEnhanced": false
-    },
-    {
-      "id": "179273620011d94af53d3618fa6ee68afcbd5030",
-      "category": "AJEDREZ",
-      "subcategory": "Problemas diarios",
-      "title": "Puzzle de ajedrez del día",
-      "summary": "Un problema táctico para resolver hoy. Rating 1800, jugado 90242 veces. Temas: middlegame, short, advantage.",
-      "curiousFact": "Este puzzle entrena: middlegame, short, advantage.",
-      "whyItMatters": "Resolver un problema táctico por día es una de las formas más efectivas de mejorar en ajedrez.",
-      "imageUrl": "https://picsum.photos/seed/530a3b6f8f21/800/450",
-      "sourceName": "Lichess",
-      "sourceUrl": "https://lichess.org/training/p8UOi",
-      "publishedAt": 1795657115520,
-      "fetchedAt": 1795657115520,
-      "readingSeconds": 20,
-      "extendedContent": null,
-      "lang": "es",
       "aiEnhanced": false
     }
   ]
