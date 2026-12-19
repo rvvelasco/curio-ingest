@@ -3,8 +3,26 @@
   "emoji": "♟",
   "label": "Ajedrez",
   "color": "#3D3D3D",
-  "updatedAt": 1797698277235,
+  "updatedAt": 1797713814433,
   "posts": [
+    {
+      "id": "556b0b938d67945689436bc4819592cfd876204a",
+      "category": "AJEDREZ",
+      "subcategory": "Problemas diarios",
+      "title": "Puzzle de ajedrez del día",
+      "summary": "Un problema táctico para resolver hoy. Rating 2057, jugado 27807 veces. Temas: middlegame, short, crushing, pin.",
+      "curiousFact": "Este puzzle entrena: middlegame, short, crushing, pin.",
+      "whyItMatters": "Resolver un problema táctico por día es una de las formas más efectivas de mejorar en ajedrez.",
+      "imageUrl": "https://picsum.photos/seed/32227036e9b8/800/450",
+      "sourceName": "Lichess",
+      "sourceUrl": "https://lichess.org/training/3XuAm",
+      "publishedAt": 1797713783736,
+      "fetchedAt": 1797713783736,
+      "readingSeconds": 20,
+      "extendedContent": null,
+      "lang": "es",
+      "aiEnhanced": false
+    },
     {
       "id": "2666faa5d643cf0037564a76d132c5cbbc4ceeaa",
       "category": "AJEDREZ",
@@ -615,24 +633,6 @@
       "readingSeconds": 20,
       "extendedContent": null,
       "lang": "es",
-      "aiEnhanced": false
-    },
-    {
-      "id": "96cd5e224118546d02d13e14fd96eab77cad39f8",
-      "category": "AJEDREZ",
-      "subcategory": "Novedades de Stockfish",
-      "title": "Stockfish Stockfish dev-20261128-6d8ba951",
-      "summary": "Precompiled binaries of the latest Stockfish development version, built automatically on every commit. > [!NOTE] > For stable, thoroughly tested builds use the [official releases](https://github.com/official-stockfish/Stockfish/releases). > Pre-releases may contain bugs. *Some platforms ship a **universal binary** that automatically selects the best instruction set for your CPU - no manual selection needed.* --- ## Commits - [`6d8ba951`](https://github.com/official-stockfish/Stockfish/commit/6d…",
-      "curiousFact": "Stockfish es de código abierto y supera con holgura a cualquier humano.",
-      "whyItMatters": "Cada versión suele traer mejoras de fuerza de juego que influyen en el análisis de todo el mundo del ajedrez.",
-      "imageUrl": "https://picsum.photos/seed/7be27990a0d2/800/450",
-      "sourceName": "GitHub · Stockfish",
-      "sourceUrl": "https://github.com/official-stockfish/Stockfish/releases/tag/stockfish-dev-20261128-6d8ba951",
-      "publishedAt": 1795902428000,
-      "fetchedAt": 1795965936067,
-      "readingSeconds": 20,
-      "extendedContent": null,
-      "lang": "en",
       "aiEnhanced": false
     }
   ]
